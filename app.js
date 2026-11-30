@@ -143,4 +143,5 @@ function showResults() {
 
 document.getElementById("start-btn").addEventListener("click", startQuiz);
 document.getElementById("restart-btn").addEventListener("click", startQuiz);
+document.getElementById("quiz-restart-btn").addEventListener("click", startQuiz);
 nextBtn.addEventListener("click", nextQuestion);
