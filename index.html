@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How Well Do You Know Chett Tiller?</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="app">
+    <h1>How Well Do You Know Chett Tiller?</h1>
+
+    <div id="stage">
+      <section id="start-screen">
+        <p>Multiple-choice quiz. Pick the right answer for each question.</p>
+        <button id="start-btn" type="button">Start Quiz</button>
+      </section>
+
+      <section id="quiz-screen" class="hidden">
+        <div class="progress-bar"><div id="progress-fill"></div></div>
+        <p id="progress"></p>
+        <h2 id="question-text"></h2>
+        <div id="options"></div>
+        <p id="feedback"></p>
+        <button id="next-btn" type="button" class="hidden">Next</button>
+      </section>
+
+      <section id="results-screen" class="hidden">
+        <h2>Quiz Complete</h2>
+        <p id="score-text"></p>
+        <button id="restart-btn" type="button">Try Again</button>
+      </section>
+    </div>
+  </main>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
